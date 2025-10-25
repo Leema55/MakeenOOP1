@@ -1,0 +1,14 @@
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\bin\Debug\net8.0\MkeenOpp.exe
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\bin\Debug\net8.0\MkeenOpp.deps.json
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\bin\Debug\net8.0\MkeenOpp.runtimeconfig.json
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\bin\Debug\net8.0\MkeenOpp.dll
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\bin\Debug\net8.0\MkeenOpp.pdb
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.AssemblyInfoInputs.cache
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.AssemblyInfo.cs
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.dll
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\refint\MkeenOpp.dll
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.pdb
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\MkeenOpp.genruntimeconfig.cache
+C:\Users\USER PC\Desktop\Makeen\MkeenOppSolution\MkeenOpp\obj\Debug\net8.0\ref\MkeenOpp.dll
